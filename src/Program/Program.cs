@@ -14,11 +14,14 @@ namespace Ucu.Poo.GameOfLife
     {
         static void Main(string[] args)
         {
-            string folder = Path.GetDirectoryName(
-                Assembly.GetExecutingAssembly().Location);
+            string folder = Path.GetDirectoryName
+            (Assembly.GetExecutingAssembly().Location);
             string boardPath = Path.Combine(folder, "board.txt");
-            // Reemplaza 👇 esta línea con tu código
-            Console.WriteLine(boardPath);
+
+            Game game = new Game(); //inicializa el juego
+            game.Iniciar(boardPath);
+            //en program solo inicializamos el juego, el resto es responsabilidad de Game;
+            //así se mantiene Program minimalista
         }
     }
 }
