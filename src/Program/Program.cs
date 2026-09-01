@@ -21,7 +21,7 @@ namespace Ucu.Poo.GameOfLife
             Game game = new Game(); //inicializa el juego
             game.Iniciar(boardPath);
             //en program solo inicializamos el juego, el resto es responsabilidad de Game;
-            //así se mantiene Program minimalista
+            //así se mantiene Program como punto de inicio, sin lógica propia
         }
     }
 }
